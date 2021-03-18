@@ -57,7 +57,7 @@ You'll be preparing the solvent here.
 
 We'll use the SPC water model with Na+ and Cl- ions at concentrations 55.5M, 0.005M and 0.005M respectively at 298K using the Kovalenko-Hirate (KH) closure.
 
-DRISM is used to ensure the dielectric constant is correctly calculated.
+DRISM is used to ensure the dielectric constant is enforced throughout the calculation.
 
 `SPC_NaCl.inp`:
 
@@ -119,6 +119,6 @@ Navigate back to the `ethene\` folder and make a new folder:
 
 Make sure you have the SFED code downloaded and placed here. Then run:
 
-`python sfed.py ../4-3D-RISM -i ethene -o ethene_SFED -c KH -p 0.03342285869 -T 298
+`$ python sfed.py ../4-3D-RISM -i ethene -o ethene_SFED -c KH -p 0.03342285869 -T 298
 `
 You should then see `ethene_SFED.dx` in your folder - this is the solvation free energy density in OpenDX format.
