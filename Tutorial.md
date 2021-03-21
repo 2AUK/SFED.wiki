@@ -113,7 +113,7 @@ Notice we tag the outputs with `G, H, C, U`. This becomes relevant when using th
 
 ### 5) SFED
 
-Navigate back to the `ethene/` folder and make a new folder:
+Navigate back to the `ethene\` folder and make a new folder:
 
 `$ mkdir 5-SFED`
 
